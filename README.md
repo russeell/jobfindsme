@@ -1,3 +1,5 @@
+> Archived：早期信息聚合尝试，后续计划重构为 Agent-Native Job Search Skill。
+
 <p align="center">
   <img src="docs/images/logo.svg" width="64" height="64" alt="JobFindsMe 标志">
 </p>
